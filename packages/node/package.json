@@ -1,0 +1,40 @@
+{
+    "name": "notebooklm-mcp",
+    "version": "0.1.0",
+    "description": "MCP Server for Google NotebookLM - Query notebooks, add sources, and check audio overviews",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "notebooklm-mcp": "dist/cli.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch",
+        "start": "node dist/cli.js run",
+        "auth": "node dist/cli.js auth"
+    },
+    "keywords": [
+        "mcp",
+        "notebooklm",
+        "google",
+        "ai",
+        "automation"
+    ],
+    "author": "Your Name",
+    "license": "MIT",
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "playwright": "^1.40.0",
+        "commander": "^12.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.3.0"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "files": [
+        "dist"
+    ]
+}
