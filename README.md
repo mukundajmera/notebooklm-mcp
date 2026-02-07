@@ -31,10 +31,10 @@ uvx notebooklm-mcp run      # Start server
 
 ```bash
 # Node.js
-npm install -g git+https://github.com/YOUR_USERNAME/notebooklm-mcp.git#packages/node
+npm install -g git+https://github.com/mukundajmera/notebooklm-mcp.git#packages/node
 
 # Python
-pip install git+https://github.com/YOUR_USERNAME/notebooklm-mcp.git#subdirectory=packages/python
+pip install git+https://github.com/mukundajmera/notebooklm-mcp.git#subdirectory=packages/python
 ```
 
 ---
